@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Ejercicio 1</h2>
+
+<form method="post">
+    <p>Nota 1:</p>
+    <input type="number" name="nota1" min="10" max="70" required>
+
+    <p>Nota 2:</p>
+    <input type="number" name="nota2" min="10" max="70" required>
+
+    <p>Nota 3:</p>
+    <input type="number" name="nota3" min="10" max="70" required>
+
+    <p>Asistencia (%):</p>
+    <input type="number" name="asistencia" min="0" max="100" required>
+
+    <br><br>
+    <button type="submit">Enviar</button>
+</form>
+
+{% if promedio != "" %}
+    <p>Promedio: {{ promedio }}</p>
+    <p>Estado: {{ estado }}</p>
+{% endif %}
+
+<br>
+<a href="/">Volver al menú</a>
+
+{% endblock %}
